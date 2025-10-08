@@ -57,6 +57,7 @@ Please check out the [Pdforge API Reference](https://docs.pdforge.com/) for more
 
 | Version | Changes                                                                                                           |
 | ------- | ----------------------------------------------------------------------------------------------------------------- |
+| 2.1.1   | Changed description and treated Print Params not being properly converted into objects                            |
 | 2.1.0   | Added `hasCover` option to include a cover page in generated PDFs to automatically hide footer and header content |
 | 2.0.0   | Added support for HTML to PDF conversion operations and custom s3 bucket configuration                            |
 | 1.0.0   | Initial release with PDF and Image generation capabilities                                                        |

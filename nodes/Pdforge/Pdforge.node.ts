@@ -24,7 +24,7 @@ export class Pdforge implements INodeType {
 		group: ['transform'],
 		version: 1,
 		subtitle: '={{$parameter["operation"] + ": " + $parameter["resource"]}}',
-		description: 'Generate PDF or PNG with pdforge',
+		description: 'Generate PDF from HTML or reusable templates with pdforge.',
 		defaults: {
 			name: 'Pdforge',
 		},

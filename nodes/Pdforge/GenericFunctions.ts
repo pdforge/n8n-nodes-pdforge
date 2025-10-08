@@ -25,6 +25,7 @@ export async function pdforgeApiRequest(
 	const options: IRequestOptions = {
 		headers: {
 			Accept: 'application/json',
+			'Content-Type': 'application/json',
 			Authorization: `Bearer ${credentials.apiKey}`,
 		},
 		method,
