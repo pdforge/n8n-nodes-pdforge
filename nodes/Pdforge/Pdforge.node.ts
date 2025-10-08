@@ -131,9 +131,10 @@ export class Pdforge implements INodeType {
 			const webhook =
 				operation === 'async' ? this.getNodeParameter('webhook', itemIndex, undefined) : undefined;
 
-			const { s3_bucket, s3_key } = this.getNodeParameter('options', itemIndex, {}) as {
+			const { s3_bucket, s3_key, hasCover } = this.getNodeParameter('options', itemIndex, {}) as {
 				s3_bucket: string;
 				s3_key: string;
+				hasCover: boolean;
 			};
 
 			const convertToImage = resource === 'image' ? true : false;
@@ -146,6 +147,7 @@ export class Pdforge implements INodeType {
 				webhook,
 				s3_bucket,
 				s3_key,
+				hasCover,
 				data,
 			};
 

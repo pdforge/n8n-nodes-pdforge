@@ -36,6 +36,14 @@ export const sharedFields: INodeProperties[] = [
 				description:
 					'Define the path (folders and filename, without extension) where your file will be saved inside your S3 bucket',
 			},
+			{
+				displayName: 'Has Cover Page',
+				name: 'hasCover',
+				type: 'boolean',
+				default: false,
+				description:
+					'Whether the PDF have a cover page, so we can hide default footers and headers',
+			},
 		],
 	},
 ];
