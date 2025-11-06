@@ -44,6 +44,14 @@ export const sharedFields: INodeProperties[] = [
 				description:
 					'Whether the PDF have a cover page, so we can hide default footers and headers',
 			},
+			{
+				displayName: 'Debug Mode',
+				name: 'debug',
+				type: 'boolean',
+				default: false,
+				description:
+					'Whether you will have access to the additional debug information, like the rendered HTML and the variables validation errors',
+			},
 		],
 	},
 ];
