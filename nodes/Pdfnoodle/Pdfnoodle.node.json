@@ -1,8 +1,12 @@
 {
-	"node": "n8n-nodes-base.Pdforge",
+	"node": "n8n-nodes-base.Pdfnoodle",
 	"nodeVersion": "2.0",
 	"codexVersion": "2.0",
-	"categories": ["Development", "Productivity", "Marketing & Content"],
+	"categories": [
+		"Development",
+		"Productivity",
+		"Marketing & Content"
+	],
 	"resources": {
 		"credentialDocumentation": [
 			{

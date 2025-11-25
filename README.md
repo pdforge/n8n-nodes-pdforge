@@ -1,10 +1,10 @@
 # n8n-nodes-pdforge
 
-This is an n8n node. It lets you use [Pdforge](https://pdforge.com) in your n8n workflows.
+This is an n8n node. It lets you use [pdf noodle](https://pdfnoodle.com) (previously pdforge) in your n8n workflows.
 
-**Pdforge Automate PDF Generation in minutes using AI**.
+**pdf noodle automates PDF Generation in minutes using AI**.
 
-Create custom PDF templates in seconds using our AI Agents, fine tune the design with our no-code builder and automate the PDF delivery with our native pdforge node inside n8n. No code or design experience needed.
+Create custom PDF templates in seconds using our AI Agents, fine tune the design with our pDF builder and automate the PDF delivery with our native pdf noodle node inside n8n. No code or design experience needed.
 
 [n8n](https://n8n.io/) is a [fair-code licensed](https://docs.n8n.io/reference/license/) workflow automation platform.
 
@@ -22,7 +22,7 @@ Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes
 
 ## Operations
 
-With pdforge you can create pdfs from html or reusable templates (or convert them to images), both synchronously or asynchronously. Here are the operations you can use:
+With pdf noodle you can create pdfs from html or reusable templates (or convert them to images), both synchronously or asynchronously. Here are the operations you can use:
 
 | Name                      | Operation           | Description                                                                                                                  | Documentation Link                                                          |
 | ------------------------- | ------------------- | ---------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
@@ -35,9 +35,9 @@ With pdforge you can create pdfs from html or reusable templates (or convert the
 
 ## Credentials
 
-You only need a pdforge API Key to integrate to start generating pdfs. You can get it using our [web portal](https://app.pdforge.com/auth/sign-up) and choosing any plan to subscribe to.
+You only need a pdf noodle API Key to integrate to start generating pdfs. You can get it using our [web portal](https://app.pdfnoodle.com/auth/sign-up) and choosing any plan to subscribe to.
 
-- [pdforge Auth Documentation](https://docs.pdforge.com/getting-started/authentication)
+- [pdf noodle Auth Documentation](https://docs.pdforge.com/getting-started/authentication)
 
 ## Compatibility
 
@@ -45,18 +45,19 @@ This package was developed & tested with n8n > 1.97.1
 
 ## Usage
 
-Please check out the [Pdforge API Reference](https://docs.pdforge.com/) for more information on how to use the integration.
+Please check out the [pdf noodle API Reference](https://docs.pdforge.com/) for more information on how to use the integration.
 
 ## Resources
 
 - [n8n community nodes documentation](https://docs.n8n.io/integrations/community-nodes/)
-- [Pdforge API Reference](https://docs.pdforge.com/)
-- [Pdforge Knowledge Base](https://docs.pdforge.com/knowledge-base)
+- [pdf noodle API Reference](https://docs.pdforge.com/)
+- [pdf noodle Knowledge Base](https://docs.pdforge.com/knowledge-base)
 
 ## Version history
 
 | Version | Changes                                                                                                           |
 | ------- | ----------------------------------------------------------------------------------------------------------------- |
+| 2.3.0   | Rebranding changing the name from pdforge to pdf noodle (everything else stays the same)                          |
 | 2.2.1   | Added debug option so you have additional information such as rendered HTML and variables validation              |
 | 2.1.1   | Changed description and treated Print Params not being properly converted into objects                            |
 | 2.1.0   | Added `hasCover` option to include a cover page in generated PDFs to automatically hide footer and header content |

@@ -26,7 +26,7 @@ export const sharedFields: INodeProperties[] = [
 				type: 'string',
 				default: '',
 				description:
-					'Set this to the ID of an active S3 connection created on pdforge to override the default storage location',
+					'Set this to the ID of an active S3 connection created on pdf noodle to override the default storage location',
 			},
 			{
 				displayName: 'S3 Key',
