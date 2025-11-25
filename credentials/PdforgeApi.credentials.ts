@@ -5,8 +5,8 @@ import {
 	INodeProperties,
 } from 'n8n-workflow';
 
-export class PdfnoodleApi implements ICredentialType {
-	name = 'pdfnoodleApi';
+export class PdforgeApi implements ICredentialType {
+	name = 'pdforgeApi';
 	displayName = 'PDF Noodle API';
 	documentationUrl = 'https://docs.pdforge.com/getting-started/authentication';
 
