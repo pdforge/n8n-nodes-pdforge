@@ -15,11 +15,11 @@ import { templateFields } from './descriptions/TemplateFields';
 import { pdfOperations } from './descriptions/PdfDescription';
 import { sharedFields } from './descriptions/SharedFields';
 
-import { pdfnoodleApiRequest } from './GenericFunctions';
-export class PdfNoodle implements INodeType {
+import { pdforgeApiRequest } from './GenericFunctions';
+export class Pdforge implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'PDF Noodle',
-		name: 'pdfnoodle',
+		name: 'pdforge',
 		icon: 'file:pdfnoodle.svg',
 		group: ['transform'],
 		version: 1,
@@ -33,7 +33,7 @@ export class PdfNoodle implements INodeType {
 		outputs: [NodeConnectionType.Main],
 		credentials: [
 			{
-				name: 'pdfnoodleApi',
+				name: 'pdforgeApi',
 				required: true,
 			},
 		],
@@ -82,7 +82,7 @@ export class PdfNoodle implements INodeType {
 			// select them easily
 			async getTemplates(this: ILoadOptionsFunctions): Promise<INodePropertyOptions[]> {
 				const returnData: INodePropertyOptions[] = [];
-				const { templates } = await pdfnoodleApiRequest.call(
+				const { templates } = await pdforgeApiRequest.call(
 					this,
 					'GET',
 					'/integration',
@@ -160,7 +160,7 @@ export class PdfNoodle implements INodeType {
 
 			const endpoint = resource === 'html-to-pdf' ? '/html-to-pdf' : '/pdf';
 
-			responseData = await pdfnoodleApiRequest.call(this, 'POST', endpoint, operation, body);
+			responseData = await pdforgeApiRequest.call(this, 'POST', endpoint, operation, body);
 
 			returnData.push(responseData as INodeExecutionData);
 		}
