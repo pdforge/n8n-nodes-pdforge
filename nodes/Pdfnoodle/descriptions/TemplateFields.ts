@@ -30,7 +30,7 @@ export const templateFields: INodeProperties[] = [
 		},
 		default: '{}',
 		description:
-			'To see the variables in your template, access pdforge interface and click on the template you want to use',
+			'To see the variables in your template, access pdf noodle interface and click on the template you want to use',
 		placeholder: '{ "variable_name": "variable_value" }',
 	},
 ];

@@ -1,20 +1,22 @@
 {
   "name": "n8n-nodes-pdforge",
-  "version": "2.2.1",
-  "description": "Pdforge Automate PDF Generation in minutes using AI.Create custom PDF templates in seconds using our AI Agents, fine tune the design with our no-code builder and automate the PDF delivery with our native pdforge node inside n8n. No code or design experience needed.",
+  "version": "2.3.0",
+  "description": "pdf noodle (previously pdforge) automates PDF Generation in minutes using AI.Create custom PDF templates in seconds using our AI Agents, fine tune the design with our PDF builder and automate the PDF delivery with our native pdforge node inside n8n. No code or design experience needed.",
   "keywords": [
     "n8n-community-node-package",
     "pdforge",
+    "pdf noodle",
+    "pdf-with-ai",
     "pdf",
     "pdf-generation-api",
     "pdf-builder",
     "pdf-api"
   ],
   "license": "MIT",
-  "homepage": "https://pdforge.com",
+  "homepage": "https://pdfnoodle.com",
   "author": {
-    "name": "pdforge",
-    "email": "support@pdforge.com"
+    "name": "pdf noodle",
+    "email": "support@pdfnoodle.com"
   },
   "repository": {
     "type": "git",
@@ -38,10 +40,10 @@
   "n8n": {
     "n8nNodesApiVersion": 1,
     "credentials": [
-      "dist/credentials/PdforgeApi.credentials.js"
+      "dist/credentials/PdfnoodleApi.credentials.js"
     ],
     "nodes": [
-      "dist/nodes/Pdforge/Pdforge.node.js"
+      "dist/nodes/Pdfnoodle/Pdfnoodle.node.js"
     ]
   },
   "devDependencies": {

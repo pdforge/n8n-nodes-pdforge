@@ -10,7 +10,7 @@ import type {
 } from 'n8n-workflow';
 import { NodeApiError } from 'n8n-workflow';
 
-export async function pdforgeApiRequest(
+export async function pdfnoodleApiRequest(
 	this: IExecuteFunctions | IWebhookFunctions | IHookFunctions | ILoadOptionsFunctions,
 	method: IHttpRequestMethods,
 	endpoint: string,
@@ -20,7 +20,7 @@ export async function pdforgeApiRequest(
 	uri?: string,
 	headers: IDataObject = {},
 ): Promise<any> {
-	const credentials = await this.getCredentials('pdforgeApi');
+	const credentials = await this.getCredentials('pdfnoodleApi');
 
 	const options: IRequestOptions = {
 		headers: {
@@ -31,7 +31,7 @@ export async function pdforgeApiRequest(
 		method,
 		body,
 		qs: query,
-		uri: uri || `https://api.pdforge.com/v1${endpoint}/${operation}`,
+		uri: uri || `https://api.pdfnoodle.com/v1${endpoint}/${operation}`,
 		json: true,
 	};
 

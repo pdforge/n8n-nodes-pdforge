@@ -15,29 +15,30 @@ import { templateFields } from './descriptions/TemplateFields';
 import { pdfOperations } from './descriptions/PdfDescription';
 import { sharedFields } from './descriptions/SharedFields';
 
-import { pdforgeApiRequest } from './GenericFunctions';
-export class Pdforge implements INodeType {
+import { pdfnoodleApiRequest } from './GenericFunctions';
+export class PdfNoodle implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'Pdforge',
-		name: 'pdforge',
-		icon: 'file:pdforge.svg',
+		displayName: 'PDF Noodle',
+		name: 'pdfnoodle',
+		icon: 'file:pdfnoodle.svg',
 		group: ['transform'],
 		version: 1,
 		subtitle: '={{$parameter["operation"] + ": " + $parameter["resource"]}}',
-		description: 'Generate PDF from HTML or reusable templates with pdforge.',
+		description:
+			'Generate PDF from HTML or reusable templates with PDF Noodle (previously pdforge).',
 		defaults: {
-			name: 'Pdforge',
+			name: 'PDF Noodle',
 		},
 		inputs: [NodeConnectionType.Main],
 		outputs: [NodeConnectionType.Main],
 		credentials: [
 			{
-				name: 'pdforgeApi',
+				name: 'pdfnoodleApi',
 				required: true,
 			},
 		],
 		requestDefaults: {
-			baseURL: 'https://api.pdforge.com',
+			baseURL: 'https://api.pdfnoodle.com',
 			headers: {
 				Accept: 'application/json',
 				'Content-Type': 'application/json',
@@ -81,7 +82,7 @@ export class Pdforge implements INodeType {
 			// select them easily
 			async getTemplates(this: ILoadOptionsFunctions): Promise<INodePropertyOptions[]> {
 				const returnData: INodePropertyOptions[] = [];
-				const { templates } = await pdforgeApiRequest.call(
+				const { templates } = await pdfnoodleApiRequest.call(
 					this,
 					'GET',
 					'/integration',
@@ -159,7 +160,7 @@ export class Pdforge implements INodeType {
 
 			const endpoint = resource === 'html-to-pdf' ? '/html-to-pdf' : '/pdf';
 
-			responseData = await pdforgeApiRequest.call(this, 'POST', endpoint, operation, body);
+			responseData = await pdfnoodleApiRequest.call(this, 'POST', endpoint, operation, body);
 
 			returnData.push(responseData as INodeExecutionData);
 		}
